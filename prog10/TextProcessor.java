@@ -1,4 +1,5 @@
-/* write a menu-driven Java program acting like a simple text processing helper.
+/* Question 10
+write a menu-driven Java program acting like a simple text processing helper.
 The program should accept a main text and a keyword from the user and then allow the user to:
 1.	View the character at a chosen position in the text,
 2.	Compare the text and the keyword to check whether they match or which one comes first alphabetically,
