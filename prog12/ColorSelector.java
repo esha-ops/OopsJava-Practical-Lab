@@ -1,4 +1,5 @@
-/* Write  a Java Swing application called Color Selector that lets the user choose colors using three checkboxes: Red, Green, and Blue. Include a JLabel titled “Selected Color” and a JButton labeled “Apply Color”.
+/* Question 12
+Write  a Java Swing application called Color Selector that lets the user choose colors using three checkboxes: Red, Green, and Blue. Include a JLabel titled “Selected Color” and a JButton labeled “Apply Color”.
 When the button is clicked, the label’s background should change based on the selected color combination:
 •	Red → RED
 •	Green → GREEN
