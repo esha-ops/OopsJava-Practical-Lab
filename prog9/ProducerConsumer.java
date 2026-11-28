@@ -1,4 +1,5 @@
-/*Write a Java program that demonstrates cooperation between multiple threads using a shared object. Create a class that acts as a buffer and contains synchronized put() and get() methods. One thread places integer values into the buffer, while another thread removes them.
+/*Question9
+Write a Java program that demonstrates cooperation between multiple threads using a shared object. Create a class that acts as a buffer and contains synchronized put() and get() methods. One thread places integer values into the buffer, while another thread removes them.
 Use the wait() and notify() methods to ensure that:
 •	The thread that places values waits when the buffer already contains a value
 •	The thread that removes values waits when the buffer is empty
