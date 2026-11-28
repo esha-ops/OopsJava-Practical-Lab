@@ -1,4 +1,4 @@
-/* Question 10
+/* Question 11
 A university is building a basic application to manage a list of student names. Develop a Java program using the HashSet collection to meet the following requirements:
 1.	Student names must be added dynamically as they are entered.
 2.	The system should automatically prevent duplicate entries.
