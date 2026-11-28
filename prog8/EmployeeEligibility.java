@@ -1,4 +1,5 @@
-/*Consider an Employee Recruitment System that prints the candidate name based on age criteria. The name and age of the candidate are taken as input. Create two user-defined exceptions named “TooOlder” and “TooYounger”.
+/* Question 8
+Consider an Employee Recruitment System that prints the candidate name based on age criteria. The name and age of the candidate are taken as input. Create two user-defined exceptions named “TooOlder” and “TooYounger”.
 Write a separate method to validate age eligibility, and make this method declare that it may throw these exceptions using the throws keyword.
 • If age > 45, the method should throw “TooOlder”
 • If age < 18, the method should throw “TooYounger”
