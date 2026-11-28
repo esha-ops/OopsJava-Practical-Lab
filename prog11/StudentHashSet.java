@@ -1,4 +1,5 @@
-/* A university is building a basic application to manage a list of student names. Develop a Java program using the HashSet collection to meet the following requirements:
+/* Question 10
+A university is building a basic application to manage a list of student names. Develop a Java program using the HashSet collection to meet the following requirements:
 1.	Student names must be added dynamically as they are entered.
 2.	The system should automatically prevent duplicate entries.
 3.	All student names should be displayed using an Iterator. 
